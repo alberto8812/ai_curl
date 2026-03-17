@@ -1,0 +1,8 @@
+{
+  "name": "JSONPlaceholder",
+  "base_url": "https://jsonplaceholder.typicode.com",
+  "endpoints": [
+    { "path": "/todos/1", "method": "GET" },
+    { "path": "/posts/1", "method": "GET" }
+  ]
+}
